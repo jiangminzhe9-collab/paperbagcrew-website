@@ -15,6 +15,7 @@
  .hot span{opacity:1;font-size:13px;font-weight:800;line-height:1.3;letter-spacing:0;padding:5px 6px;max-width:calc(100% - 2px);white-space:normal;text-align:center;background:#090b10f2;border-color:#ffc653;color:#ffda88}
  .quad span{font-size:14px;font-weight:800;padding:6px;display:inline-block}
  #zone-cards{grid-template-columns:1fr}
+ #zone-cards .card > img{height:auto;aspect-ratio:auto;object-fit:contain}
  #zone-cards .pad{padding:20px}
  .card h3{font-size:23px}
  .collection-links a{overflow-wrap:anywhere}
